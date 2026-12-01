@@ -57,7 +57,8 @@ MIIIMEUniWrapper.ini     # [Settings] Cleanup target and rules / 정리 대상 �
 > This Program was created with AutoIt. Some antivirus programs may incorrectly detect it as a virus.  
 > 본 프로그램은 AutoIt으로 제작되었습니다. 일부 백신이 바이러스로 오진 할 수 있습니다. 
 
-**File Checksum (SHA-256) :** `e47275b15d702e396a6822eac227626e4aaad39c2b46c7839f4ea47251418695`
+**File Checksum (SHA-256) :** `e47275b15d702e396a6822eac227626e4aaad39c2b46c7839f4ea47251418695`  
+**Archive Password (False-positive prevention) :** `miiime.com`  
 
 ---
 
